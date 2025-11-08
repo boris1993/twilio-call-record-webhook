@@ -1,0 +1,21 @@
+{
+  "name": "twilio-call-recorder",
+  "version": "1.0.0",
+  "description": "A webhook that handles Twilio incoming calls and record",
+  "main": "index.js",
+  "scripts": {
+    "publish": "npx tsc",
+    "start": "tsc && node dist/app.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.46.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "twilio": "^5.10.4"
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "twilio-call-record-webhook",
+    "main": "src/app.ts",
+    "compatibility_date": "2022-07-12",
+    "account_id": "34018b4941d2988926ae8ac16f096d26",
+    "observability": {
+        "enabled": true
+    }
+}
