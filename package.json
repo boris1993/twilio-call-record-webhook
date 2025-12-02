@@ -15,7 +15,7 @@
     "wrangler": "^4.46.0"
   },
   "dependencies": {
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "twilio": "^5.10.4"
   }
 }
