@@ -10,12 +10,12 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@types/express": "^5.0.5",
+    "@types/express": "^5.0.6",
     "typescript": "^5.9.3",
     "wrangler": "^4.46.0"
   },
   "dependencies": {
-    "express": "^5.1.0",
+    "express": "^5.2.1",
     "twilio": "^5.10.4"
   }
 }
